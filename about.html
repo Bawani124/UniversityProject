@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html >
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>University website design</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- font awesome 4 CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"></head>
+<body>
+    <section class="sub-header">
+        <nav>
+            <a href="index.html">
+                <img src ="eduford_img/logo.png">
+            </a>
+            <div class ="nav-links" id="navLinks">
+                <!-- menu close icon for smaller screens using font awesome -->
+                <i class="fa fa-times" onclick="hideMenu()"></i>
+                <ul>
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="course.html">COURSE</a></li>
+                    <li><a href="blog.html">BLOG</a></li>
+                    <li><a href="contact.html">CONTACT</a></li>
+
+                </ul>
+            </div>
+            <!-- menu icon for smaller screens using font awesome -->
+            <i class="fa fa-bars" onclick="showMenu()"></i> 
+        </nav>
+            <h1>About Us</h1>
+    </section>
+
+    <!-- about us content -->
+    <section class="about-us">
+            <div class="row">
+                <div class="about-col">
+                    <h1>We are the world's largest university</h1>
+                    <p>At the University of Minnesota Twin Cities, we seek new knowledge that can change how we all work and live. We prepare students to meet the great challenges facing our state, our nation, and our world. And we apply our expertise as students, faculty, and staff to engage with communities across Minnesota.</p>
+                    <a  class="red-btn">EXPLORE NOW</a>
+                </div>
+                <div class="about-col">
+                    <img src="../University/eduford_img/about.jpg" >
+                </div>
+            </div>
+    
+    </section>
+
+
+    <!-- Footer -->
+    <section class="Footer">
+        <h4>About Us</h4>
+        <p>We provide an exceptional learning experience for our students, <br>combining the benefits of a small welcoming institute with all of the advantages student need.</p>
+        <div >
+            <i class="fa fa-facebook" ></i>
+            <i class="fa fa-twitter" ></i>
+            <i class="fa fa-linkedin" ></i>
+            <i class="fa fa-instagram" ></i>
+        </div>
+    </section>
+
+    <!-- javascript for toggle menu for smaller screen -->
+    <script>
+        var navLinks = document.getElementById("navLinks")
+
+        function hideMenu(){
+            navLinks.style.right ="-200px";
+        }
+
+        function showMenu(){
+            navLinks.style.right = "0";
+        }
+    </script>
+    
+</body>
+</html>

@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html >
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>University website design</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- font awesome 4 CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"></head>
+ <body>
+    <section class="sub-header">
+        <nav>
+            <a href="index.html">
+                <img src ="eduford_img/logo.png">
+            </a>
+            <div class ="nav-links" id="navLinks">
+                <!-- menu close icon for smaller screens using font awesome -->
+                <i class="fa fa-times" onclick="hideMenu()"></i>
+                <ul>
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="course.html">COURSE</a></li>
+                    <li><a href="blog.html">BLOG</a></li>
+                    <li><a href="contact.html">CONTACT</a></li>
+
+                </ul>
+            </div>
+            <!-- menu icon for smaller screens using font awesome -->
+            <i class="fa fa-bars" onclick="showMenu()"></i> 
+        </nav>
+            <h1>Our Certificate & Online Program for 2024</h1>
+    </section>
+
+    <!-- Blog page content -->
+    <section class="blog-content">
+        <div class="row">
+            <div class="blog-left">
+                <img src="../University/eduford_img/certificate.jpg" >
+                <h2>Our Certificate & Online Program for 2024</h2>
+                <p>Originally known as the Franco-British Guild, the Institute is dedicated to promoting the study of language and cultural understanding and offers interdisciplinary undergraduate programmes in the fields of French Studies and International Politics. It also runs a postgraduate programme in Urban History and Culture with an option of a term at Queen Mary University in London. Additionally, it hosts one postgraduate Queen Mary University of London programme in Paris in law.Currently, in a newly defined Europe, the University of London Institute in Paris continues its work as a bridge between British and French academic communities, as well as reaching out into wider Europe and beyond.  It has strategic partnerships with Queen Mary University of London, King’s College London and Goldsmiths, University of London, as well as with HESAM University in Paris and Thomas Jefferson University in Philadelphia. In addition, the institute works closely with the British Council France on policy dialogues and other initiatives.</p>
+                <br>
+                <p>We provide an exceptional learning experience for our students, combining the benefits of a small welcoming institute with all of the advantages of a leading UK university with global reach. Studying at the University of London Institute in Paris will either lead to the award of a University of London or a Queen Mary University of London degree, internationally-recognised qualifications that will stand you in good stead for your future career.</p>
+                <br>
+                <p>Paris has long been a major cultural and intellectual crossroads, recognised throughout the world as one of the great centres for creative excellence. Today, Paris is one of the most influential cities in the world and a leading centre of politics, education, entertainment, media, science, and the arts. The University of London Institute in Paris aims to be an academic institution of distinction through excellence in teaching and research and the relevance of its academic activity and engagement as a bridge into Paris and mainland Europe.</p>
+                <div class="comment-box">
+                    <h3>Leave a Comment</h3>
+                    <form class="comment-form">
+                        <input type="text" placeholder="Enter name">
+                        <input type="email" placeholder="Enter your email">
+                        <textarea  rows="5" placeholder="Your comment"></textarea>
+                        <button type="submit" class="red-btn">POST COMMENT</button>
+                    </form>
+                </div>
+            </div>
+            <div class="blog-right">
+                <h3>Post Categories</h3>
+               
+                <div>
+                    <span>Buisness Analytics</span>
+                    <span>21</span>
+                </div>
+                <div>
+                    <span>Data Science</span>
+                    <span>28</span>
+                </div>
+                <div>
+                    <span>Machine Learning</span>
+                    <span>25</span>
+                </div>
+                <div>
+                    <span>Computer SCience</span>
+                    <span>32</span>
+                </div>
+                <div>
+                    <span>Journalism</span>
+                    <span>44</span>
+                </div>
+                <div>
+                    <span>Commerce</span>
+                    <span>42</span>
+                </div>
+                <div>
+                    <span>AutoCAD</span>
+                    <span>40</span>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+ 
+    <!-- Footer -->
+    <section class="Footer">
+        <h4>About Us</h4>
+        <p>We provide an exceptional learning experience for our students, <br>combining the benefits of a small welcoming institute with all of the advantages student need.</p>
+        <div >
+            <i class="fa fa-facebook" ></i>
+            <i class="fa fa-twitter" ></i>
+            <i class="fa fa-linkedin" ></i>
+            <i class="fa fa-instagram" ></i>
+        </div>
+    </section>
+
+    <!-- javascript for toggle menu for smaller screen -->
+    <script>
+        var navLinks = document.getElementById("navLinks")
+
+        function hideMenu(){
+            navLinks.style.right ="-200px";
+        }
+
+        function showMenu(){
+            navLinks.style.right = "0";
+        }
+    </script>
+    
+</body>
+</html>
